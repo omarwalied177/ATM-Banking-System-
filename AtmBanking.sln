@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{FBAE9F86-F956-4B72-BE17-819CB42F08A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AtmBanking", "src\AtmBanking\AtmBanking.csproj", "{B4154C33-A5A9-46A2-BB31-69353DC22572}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{20B242F8-B8E1-4FE6-948C-B3FCF741E831}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AtmBanking.Tests", "tests\AtmBanking.Tests\AtmBanking.Tests.csproj", "{EDFEBC74-A096-4F36-82E9-C0C150B153CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4154C33-A5A9-46A2-BB31-69353DC22572}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4154C33-A5A9-46A2-BB31-69353DC22572}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4154C33-A5A9-46A2-BB31-69353DC22572}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4154C33-A5A9-46A2-BB31-69353DC22572}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDFEBC74-A096-4F36-82E9-C0C150B153CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDFEBC74-A096-4F36-82E9-C0C150B153CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDFEBC74-A096-4F36-82E9-C0C150B153CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDFEBC74-A096-4F36-82E9-C0C150B153CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B4154C33-A5A9-46A2-BB31-69353DC22572} = {FBAE9F86-F956-4B72-BE17-819CB42F08A5}
+		{EDFEBC74-A096-4F36-82E9-C0C150B153CB} = {20B242F8-B8E1-4FE6-948C-B3FCF741E831}
+	EndGlobalSection
+EndGlobal

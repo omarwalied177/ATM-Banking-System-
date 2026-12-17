@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# the local account store written at run time
+data/
+*.json.tmp
